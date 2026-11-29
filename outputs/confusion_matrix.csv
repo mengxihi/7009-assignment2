@@ -1,0 +1,5 @@
+,glioma_tumor,meningioma_tumor,no_tumor,pituitary_tumor
+glioma_tumor,24,38,37,1
+meningioma_tumor,1,98,13,3
+no_tumor,3,3,98,1
+pituitary_tumor,0,16,8,50
