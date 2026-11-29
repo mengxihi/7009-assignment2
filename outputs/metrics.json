@@ -1,0 +1,18 @@
+{
+  "device": "cpu",
+  "test_images": 394,
+  "accuracy": 0.6852791878172588,
+  "macro_precision": 0.7566742397387558,
+  "macro_recall": 0.6752957305131218,
+  "macro_f1": 0.6567693946954172,
+  "weighted_precision": 0.7402493118474778,
+  "weighted_recall": 0.6852791878172588,
+  "weighted_f1": 0.6527827342116662,
+  "best_validation_accuracy": 0.8767441860465116,
+  "batch_size": 16,
+  "epochs": 5,
+  "learning_rate": 1e-05,
+  "image_size": 255,
+  "seed": 42,
+  "freeze_features": true
+}

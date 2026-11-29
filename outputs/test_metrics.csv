@@ -1,0 +1,2 @@
+device,test_images,accuracy,macro_precision,macro_recall,macro_f1,weighted_precision,weighted_recall,weighted_f1,best_validation_accuracy,batch_size,epochs,learning_rate,image_size,seed,freeze_features
+cpu,394,0.6852791878172588,0.7566742397387558,0.6752957305131218,0.6567693946954172,0.7402493118474778,0.6852791878172588,0.6527827342116662,0.8767441860465116,16,5,1e-05,255,42,True
