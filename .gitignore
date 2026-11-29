@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+data/
+brain_mri.zip
+brain_mri.zip.part-*

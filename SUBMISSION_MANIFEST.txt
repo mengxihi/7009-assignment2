@@ -1,0 +1,13 @@
+WQF7009 Assignment 2 submission manifest
+
+Primary submission items:
+- Report PDF: report/Assignment2_Explainable_AI_Report.pdf
+- GitHub repository: https://github.com/mengxihi/7009-assignment2
+
+Supporting files:
+- Assignment2_LRP_BrainMRI.ipynb
+- local_train.py
+- README.md
+- requirements.txt
+- figures/ (five labelled evidence images)
+- outputs/ (metrics, reports, predictions, training history, case register)
