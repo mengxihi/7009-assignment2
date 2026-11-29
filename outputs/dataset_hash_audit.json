@@ -1,0 +1,14 @@
+{
+  "total_images": 3264,
+  "unique_sha256": 3027,
+  "duplicate_groups": 166,
+  "redundant_files": 237,
+  "cross_split_duplicate_groups": 64,
+  "test_images_with_training_hash_match": 88,
+  "policy": "Original files and the official split were preserved; no images were deleted.",
+  "full_test_accuracy": 0.6852791878172588,
+  "full_test_macro_f1": 0.6567693946954172,
+  "deduplicated_test_images": 306,
+  "deduplicated_test_accuracy": 0.6111111111111112,
+  "deduplicated_test_macro_f1": 0.5568019671623297
+}
