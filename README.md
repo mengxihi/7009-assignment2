@@ -5,6 +5,14 @@
 Student: RANFEI SONG (25119533)  
 Task: four-class brain MRI classification with VGG16, Layer-wise Relevance Propagation (LRP), and Grad-CAM.
 
+## Final measured results
+
+- Test images: 394
+- Accuracy: 68.5%
+- Macro F1: 65.7%
+- Weighted F1: 65.3%
+- Best validation accuracy used for checkpoint selection: 87.7%
+
 ## Contents
 
 - `Assignment2_LRP_BrainMRI.ipynb`: complete notebook covering dataset loading, smoke test, VGG16 training, test evaluation, LRP, Grad-CAM, and case comparison.
@@ -12,6 +20,16 @@ Task: four-class brain MRI classification with VGG16, Layer-wise Relevance Propa
 - `outputs/`: metrics, classification report, test predictions, training history, and explanation case register.
 - `figures/`: source dataset evidence, loader evidence, confusion matrix, and two three-panel explanation cases.
 - `checkpoints/`: the best validation checkpoint when included.
+
+## Evidence
+
+![Dataset storage evidence](figures/dataset_download_evidence.png)
+
+![Test confusion matrix](figures/confusion_matrix.png)
+
+![Case A explanation](figures/comparison_case_A.png)
+
+![Case B explanation](figures/comparison_case_B.png)
 
 ## Dataset
 
@@ -40,6 +58,10 @@ The dataset archive is not committed because of its size. The notebook contains 
 4. Run all cells.
 5. Results are written under `MyDrive/xai-series/assignment2_results/`.
 
+If the full 88 MB archive cannot be uploaded through an automated browser,
+upload the split files `brain_mri.zip.part-aa` and `brain_mri.zip.part-ab`
+instead. The notebook reassembles them before extraction.
+
 ## Reproduce locally on macOS
 
 PyTorch and Torchvision are required. The local fallback uses an Apple/CPU PyTorch build:
@@ -61,7 +83,7 @@ Both methods use the same checkpoint, image, preprocessing, and predicted class.
 
 ## Main limitation
 
-The dataset does not include patient identifiers or expert lesion masks in this workflow. Patient-level independence, tumour localization accuracy, score calibration, causal faithfulness, and clinical utility were not established.
+The public dataset contains exact duplicate images across its official train and test folders. A SHA-256 audit found 88 test images whose content also appears in the training pool. The original files and split were preserved, and `outputs/dataset_hash_audit.json` reports both the full-test and leakage-aware metrics. The dataset does not include patient identifiers or expert lesion masks in this workflow. Patient-level independence, tumour localization accuracy, score calibration, causal faithfulness, and clinical utility were not established.
 
 ## References
 
